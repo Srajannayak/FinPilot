@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_surface"
+    android:padding="20dp">
+
+    <!-- Header & Close -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose Companion Emoji"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/dark_heading" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Pick from categories or type any system emoji"
+                android:textSize="12.5sp"
+                android:textColor="@color/text_secondary" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_close_emoji_picker"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_delete"
+            app:tint="@color/text_tertiary"
+            android:contentDescription="Close" />
+    </LinearLayout>
+
+    <!-- Custom Direct Emoji Input Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/et_custom_emoji_input"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input_field"
+            android:hint="Type or paste any emoji (e.g. 🦊)"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_tertiary"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btn_apply_custom_emoji"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="@color/primary"
+            android:text="Use"
+            android:textColor="@android:color/white"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Category Tabs Horizontal Scroll -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/layout_emoji_tabs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tab_smileys"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="😀 Smileys"
+                android:textSize="12.5sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_card_selected"
+                android:textColor="@color/primary_dark" />
+
+            <TextView
+                android:id="@+id/tab_people"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="👋 People"
+                android:textSize="12.5sp"
+                android:background="@drawable/bg_card_unselected"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tab_animals"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="🐼 Animals"
+                android:textSize="12.5sp"
+                android:background="@drawable/bg_card_unselected"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tab_food"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="🍔 Food"
+                android:textSize="12.5sp"
+                android:background="@drawable/bg_card_unselected"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tab_finance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="💸 Finance &amp; Travel"
+                android:textSize="12.5sp"
+                android:background="@drawable/bg_card_unselected"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tab_symbols"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="✨ Symbols"
+                android:textSize="12.5sp"
+                android:background="@drawable/bg_card_unselected"
+                android:textColor="@color/text_secondary" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Emoji Grid Recycler / Container -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_emoji_grid"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:layout_marginTop="12dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>

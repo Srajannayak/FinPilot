@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="6dp">
+
+    <!-- Bot Message Bubble Container -->
+    <LinearLayout
+        android:id="@+id/layout_bot_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="top|start"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_badge_synced"
+            android:text="🤖"
+            android:gravity="center"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="40dp"
+            android:background="@drawable/bg_chat_bot"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_bot_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hey Rahul! I'm your FinPilot Coach. What's on your financial mind today?"
+                android:textSize="13.5sp"
+                android:lineSpacingExtra="2dp"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tv_bot_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Just now"
+                android:textSize="10sp"
+                android:textColor="@color/text_tertiary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- User Message Bubble Container -->
+    <LinearLayout
+        android:id="@+id/layout_user_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="top|end"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_chat_user"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_user_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Can I spend ₹2,000 on food?"
+                android:textSize="13.5sp"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tv_user_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_gravity="end"
+                android:text="Just now"
+                android:textSize="10sp"
+                android:textColor="@color/text_tertiary" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_badge_income"
+            android:text="👤"
+            android:gravity="center"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

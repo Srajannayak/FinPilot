@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- FinPilot Minimal Brand Mark: Geometric Forward-Momentum "F" with Financial Surge -->
+
+    <!-- Base Capsule / Left Pillar (Dark Slate) -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M12,12 C12,9.79 13.79,8 16,8 L18,8 C20.21,8 22,9.79 22,12 L22,36 C22,38.21 20.21,40 18,40 L16,40 C13.79,40 12,38.21 12,36 Z" />
+
+    <!-- Top Forward Surge Bar (Emerald Green) -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M22,8 L33,8 C35.21,8 36.85,9.97 36.5,12.14 L35.2,20.14 C34.9,21.78 33.5,23 31.84,23 L22,23 Z" />
+
+    <!-- Mid Momentum Bar (Mint Green Accent) -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M22,27 L29.5,27 C31.71,27 33.35,28.97 33,31.14 L32.3,35.14 C32,36.78 30.6,38 28.94,38 L22,38 Z" />
+
+    <!-- Dynamic Financial Trajectory Dot / Spark -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M37,14 A2.5,2.5 0 1,1 42,14 A2.5,2.5 0 1,1 37,14 Z" />
+
+</vector>

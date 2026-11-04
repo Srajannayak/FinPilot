@@ -1,0 +1,99 @@
+plugins {
+    id 'com.android.application'
+}
+
+Properties signingProps = new Properties()
+File signingFile = rootProject.file('signing.properties')
+if (signingFile.exists()) {
+    signingProps.load(new FileInputStream(signingFile))
+}
+
+android {
+    namespace 'com.finpilot.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.finpilot.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 2
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // Optional cloud API base URL — app is 100% offline-first and functional without it
+        buildConfigField "String", "API_BASE_URL", "\"http://192.168.1.6:5000/api/\""
+    }
+
+    signingConfigs {
+        release {
+            if (signingProps.containsKey('KEYSTORE_FILE') && file(signingProps['KEYSTORE_FILE']).exists()) {
+                storeFile file(signingProps['KEYSTORE_FILE'])
+                storePassword signingProps['KEYSTORE_PASSWORD']
+                keyAlias signingProps['KEY_ALIAS']
+                keyPassword signingProps['KEY_PASSWORD']
+            }
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ""
+            debuggable true
+            if (signingProps.containsKey('KEYSTORE_FILE') && file(signingProps['KEYSTORE_FILE']).exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+        release {
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (signingProps.containsKey('KEYSTORE_FILE') && file(signingProps['KEYSTORE_FILE']).exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // AndroidX
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.preference:preference:1.2.1'
+
+    // Room (local offline database — Primary Source of Truth)
+    implementation 'androidx.room:room-runtime:2.6.1'
+    annotationProcessor 'androidx.room:room-compiler:2.6.1'
+
+    // Retrofit + OkHttp (optional cloud sync)
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+
+    // Gson
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // WorkManager (background offline-first sync worker)
+    implementation 'androidx.work:work-runtime:2.9.0'
+
+    // EncryptedSharedPreferences (Keystore-backed token storage)
+    implementation 'androidx.security:security-crypto:1.1.0-alpha06'
+
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:5.3.1'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

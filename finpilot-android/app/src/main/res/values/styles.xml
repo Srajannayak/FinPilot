@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!--  FinPilot Fintech Reusable Button Styles                              -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Primary Emerald Action Button (Green Background + Crisp White Text) -->
+    <style name="Widget.FinPilot.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/min_touch_target</item>
+        <item name="android:paddingHorizontal">@dimen/spacing_lg</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+    </style>
+
+    <!-- Secondary Clean Button (White Background + Dark Green Text + Subtle Border) -->
+    <style name="Widget.FinPilot.Button.Secondary" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="android:textColor">@color/dark_heading</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/min_touch_target</item>
+        <item name="android:paddingHorizontal">@dimen/spacing_lg</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+    </style>
+
+    <!-- Danger Button (Soft Red Background + Crimson Text) -->
+    <style name="Widget.FinPilot.Button.Danger" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/bg_button_danger</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/min_touch_target</item>
+        <item name="android:paddingHorizontal">@dimen/spacing_lg</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+    </style>
+
+    <!-- Tertiary / Text Button -->
+    <style name="Widget.FinPilot.Button.Tertiary" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/primary_dark</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/button_height_sm</item>
+        <item name="android:paddingHorizontal">@dimen/spacing_md</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!--  FinPilot Fintech Card Style                                          -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <style name="Widget.FinPilot.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="cardElevation">1dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!--  Typography Styles                                                    -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <style name="TextAppearance.FinPilot.HeroBalance" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/dark_heading</item>
+    </style>
+
+    <style name="TextAppearance.FinPilot.SectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.FinPilot.CardTitle" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.FinPilot.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+</resources>

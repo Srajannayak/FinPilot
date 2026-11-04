@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/et_sched_name"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Name (e.g. House Rent, Car Loan EMI)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <EditText
+                android:id="@+id/et_sched_amount"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="Amount (₹)"
+                android:inputType="numberDecimal"
+                android:paddingHorizontal="14dp"
+                android:textSize="14sp" />
+
+            <Spinner
+                android:id="@+id/spinner_sched_frequency"
+                android:layout_width="130dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_field" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/et_sched_category"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Category (e.g. Housing, EMI, Utilities)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/et_sched_next_due_date"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Next Due Date (yyyy-MM-dd)"
+            android:inputType="date"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/et_sched_notes"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Notes (optional)"
+            android:inputType="textCapSentences"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

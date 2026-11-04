@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Adaptive Icon Foreground: Centered in 72dp safe zone (x: 28 to 80, y: 28 to 80) -->
+
+    <!-- Base Capsule / Left Pillar (Dark Slate) -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M34,36 C34,33.79 35.79,32 38,32 L40,32 C42.21,32 44,33.79 44,36 L44,72 C44,74.21 42.21,76 40,76 L38,76 C35.79,76 34,74.21 34,72 Z" />
+
+    <!-- Top Forward Surge Bar (Emerald Green) -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M44,32 L66,32 C68.21,32 69.85,33.97 69.5,36.14 L67.8,45.14 C67.4,47.2 65.6,48.7 63.5,48.7 L44,48.7 Z" />
+
+    <!-- Mid Momentum Bar (Mint Green Accent) -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M44,53 L59,53 C61.21,53 62.85,54.97 62.5,57.14 L61.3,62.14 C60.9,64.2 59.1,65.7 57,65.7 L44,65.7 Z" />
+
+    <!-- Dynamic Financial Trajectory Spark -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M71,36 A3.5,3.5 0 1,1 78,36 A3.5,3.5 0 1,1 71,36 Z" />
+
+</vector>

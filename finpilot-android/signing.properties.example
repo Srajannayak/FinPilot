@@ -1,0 +1,7 @@
+# FinPilot Release Signing Properties Template
+# Copy this file to 'signing.properties' (gitignored) and fill in your actual production keystore details:
+#
+# KEYSTORE_FILE=app/keystore/finpilot-release.jks
+# KEYSTORE_PASSWORD=your_keystore_password
+# KEY_ALIAS=finpilot
+# KEY_PASSWORD=your_key_password

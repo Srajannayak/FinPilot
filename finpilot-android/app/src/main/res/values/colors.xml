@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!--  FinPilot Clean Light Fintech Design System — White + Light Green      -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Primary Accent Green (Soft/light professional fintech green) -->
+    <color name="primary">#22A861</color>               <!-- Main Soft Professional Accent Green -->
+    <color name="primary_accent">#2DBE72</color>        <!-- Vibrant Secondary Light Green -->
+    <color name="primary_dark">#1A874D</color>          <!-- Darker Green for Press State / Contrast -->
+    <color name="primary_darker">#146C3E</color>
+    <color name="primary_light">#E8F7EE</color>         <!-- Supporting Pale Green (Pills, Badges) -->
+    <color name="primary_pale">#F0FAF4</color>          <!-- Very Subtle Soft Green Tint -->
+    <color name="primary_gradient_start">#22A861</color>
+    <color name="primary_gradient_end">#1A874D</color>
+
+    <!-- Dominant Screen Backgrounds & Surfaces (100% Light/White Fintech) -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#FFFFFF</color>            <!-- Clean Pure White Background -->
+    <color name="background_primary">#FFFFFF</color>    <!-- Clean Pure White Background -->
+    <color name="background_soft">#F8FAF9</color>       <!-- Very Near-White Section Background -->
+    <color name="surface">#FFFFFF</color>               <!-- Pure White Card Surface -->
+    <color name="surface_elevated">#FFFFFF</color>      <!-- White Elevated Surface -->
+    <color name="surface_card">#FFFFFF</color>          <!-- Pure White Card Surface -->
+    <color name="surface_mint_tint">#E8F7EE</color>     <!-- Supporting Pale Green Background -->
+    <color name="surface_chat_user">#F3F4F6</color>     <!-- Soft Light Grey for User Chat Bubble -->
+    <color name="surface_chat_bot">#E8F7EE</color>      <!-- Supporting Pale Green for Bot Chat Bubble -->
+
+    <color name="accent">#22A861</color>
+    <color name="accent_light">#E8F7EE</color>
+    <color name="mint_highlight">#22A861</color>
+    <color name="gold_intelligence">#D97706</color>     <!-- Warm Amber for Attention -->
+    <color name="gold_bg">#FEF3C7</color>               <!-- Pale Amber Attention Background -->
+
+    <!-- Headings & Typography Colors -->
+    <color name="dark_heading">#18201D</color>          <!-- Dark Charcoal for Major Headings -->
+    <color name="dark_emerald">#1A874D</color>
+
+    <!-- Semantic Financial Directional Colors -->
+    <color name="income_color">#22A861</color>          <!-- Soft Professional Green for Income -->
+    <color name="income_bg">#E8F7EE</color>             <!-- Supporting Pale Green -->
+    <color name="income_dark">#1A874D</color>
+
+    <color name="expense_color">#E11D48</color>         <!-- Restrained Red/Coral for Expense -->
+    <color name="expense_bg">#FFE4E6</color>            <!-- Pale Red/Rose Background -->
+    <color name="expense_dark">#BE123C</color>
+
+    <!-- High-Contrast Typography -->
+    <color name="text_primary">#18201D</color>          <!-- Deep Charcoal / Near-Black -->
+    <color name="text_secondary">#64748B</color>        <!-- Muted Neutral Gray -->
+    <color name="text_tertiary">#94A3B8</color>         <!-- Light Muted Gray for Hints -->
+    <color name="text_on_primary">#FFFFFF</color>       <!-- Crisp White Text on Green Buttons -->
+    <color name="text_on_secondary">#22A861</color>     <!-- Green Text for Outlined Buttons -->
+
+    <!-- Subtle 1dp Borders & Dividers -->
+    <color name="card_border">#E5ECE8</color>           <!-- Subtle 1dp Border -->
+    <color name="card_border_subtle">#F1F5F3</color>
+    <color name="divider">#E5ECE8</color>
+
+    <!-- Status & Alerts -->
+    <color name="status_synced">#22A861</color>
+    <color name="status_synced_bg">#E8F7EE</color>
+    <color name="status_pending">#D97706</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_failed">#E11D48</color>
+    <color name="status_failed_bg">#FFE4E6</color>
+
+    <color name="warning">#D97706</color>
+    <color name="warning_bg">#FEF3C7</color>
+    <color name="error">#E11D48</color>
+    <color name="error_bg">#FFE4E6</color>
+    <color name="info">#0284C7</color>
+    <color name="info_bg">#E0F2FE</color>
+
+    <!-- Privacy Center Palette (Clean Light) -->
+    <color name="privacy_shield_green">#22A861</color>
+    <color name="privacy_shield_bg">#E8F7EE</color>
+    <color name="privacy_navy">#18201D</color>
+    <color name="privacy_slate">#FFFFFF</color>
+    <color name="privacy_gold">#D97706</color>
+    <color name="privacy_gold_bg">#FEF3C7</color>
+</resources>

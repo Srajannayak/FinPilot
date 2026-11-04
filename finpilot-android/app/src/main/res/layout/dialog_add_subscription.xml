@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <EditText
+            android:id="@+id/et_sub_emoji"
+            android:layout_width="54dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_input_field"
+            android:gravity="center"
+            android:text="🎬"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/et_sub_name"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input_field"
+            android:hint="Service Name (e.g. Netflix, Spotify)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <EditText
+            android:id="@+id/et_sub_amount"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Price (₹)"
+            android:inputType="numberDecimal"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+
+        <Spinner
+            android:id="@+id/spinner_sub_cycle"
+            android:layout_width="130dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_input_field" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/et_sub_next_date"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_field"
+        android:hint="Next Billing Date (yyyy-MM-dd)"
+        android:inputType="date"
+        android:paddingHorizontal="14dp"
+        android:textSize="14sp"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/et_sub_category"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_field"
+        android:hint="Category (e.g. Entertainment, Fitness)"
+        android:inputType="textCapWords"
+        android:paddingHorizontal="14dp"
+        android:textSize="14sp" />
+
+</LinearLayout>
