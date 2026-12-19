@@ -1,8 +1,8 @@
-# FinPilot Android SMS Privacy Documentation
+# FinSage Android SMS Privacy Documentation
 
 ## Overview
 
-FinPilot's Android companion application includes an optional Automatic Transaction Detection feature that reads incoming SMS messages to detect financial transactions from banks and UPI services.
+FinSage's Android companion application includes an optional Automatic Transaction Detection feature that reads incoming SMS messages to detect financial transactions from banks and UPI services.
 
 This document describes how the feature works, what data is processed, what data is stored, and how users can control it.
 
@@ -10,11 +10,11 @@ This document describes how the feature works, what data is processed, what data
 
 ## Why SMS Access Is Required
 
-FinPilot cannot detect bank and UPI transaction notifications without access to incoming SMS messages.
+FinSage cannot detect bank and UPI transaction notifications without access to incoming SMS messages.
 
 Indian banks and UPI services (HDFC, ICICI, SBI, Axis, PayTm, PhonePe, GPay, etc.) send financial transaction confirmations via SMS in real time.
 
-To automatically detect these and create transaction records in the user's FinPilot account, the app must receive and process these incoming SMS messages.
+To automatically detect these and create transaction records in the user's FinSage account, the app must receive and process these incoming SMS messages.
 
 **The permission used:** `android.permission.RECEIVE_SMS`
 
@@ -69,7 +69,7 @@ When a financial transaction SMS is detected, only the following structured data
 
 ## What Is Uploaded to the Server
 
-Only the structured transaction data listed above is sent to the FinPilot backend via HTTPS.
+Only the structured transaction data listed above is sent to the FinSage backend via HTTPS.
 
 The following is **never** uploaded:
 - Raw SMS messages
@@ -113,12 +113,12 @@ The Android app stores the following locally using the Room database:
 
 ## Data Sharing
 
-FinPilot does **not**:
+FinSage does **not**:
 - Sell SMS data to any third party
 - Share SMS data with advertising networks
 - Send SMS data to any AI/ML service
 - Upload the user's SMS inbox
-- Use SMS data for any purpose other than financial transaction tracking within the user's own FinPilot account
+- Use SMS data for any purpose other than financial transaction tracking within the user's own FinSage account
 
 ---
 
@@ -127,7 +127,7 @@ FinPilot does **not**:
 | Permission | Reason |
 |---|---|
 | `RECEIVE_SMS` | Detect incoming financial transaction SMS in real time |
-| `INTERNET` | Upload structured transaction data to FinPilot backend |
+| `INTERNET` | Upload structured transaction data to FinSage backend |
 | `ACCESS_NETWORK_STATE` | Determine connectivity before sync attempts |
 | `POST_NOTIFICATIONS` | Show transaction-detected notifications (Android 13+) |
 | `RECEIVE_BOOT_COMPLETED` | Re-enable sync after device reboot |
@@ -139,14 +139,14 @@ FinPilot does **not**:
 
 ### SMS Permission Policy
 
-Google Play restricts use of `READ_SMS` and `RECEIVE_SMS` permissions. FinPilot's use case may qualify under the **"SMS-based money management"** permitted use case, subject to Play Console declaration and Google review.
+Google Play restricts use of `READ_SMS` and `RECEIVE_SMS` permissions. FinSage's use case may qualify under the **"SMS-based money management"** permitted use case, subject to Play Console declaration and Google review.
 
 **Requirements for Play Store submission include:**
 
 1. **Permissions Declaration Form:** Declare the specific use case (SMS-based money management) in the Play Console
 2. **Privacy Policy:** A published privacy policy explaining SMS data usage
 3. **Core Functionality:** SMS access must be core to the app's functionality (which it is for this feature)
-4. **No Advertising Use:** SMS data must not be used for advertising (FinPilot does not use it for advertising)
+4. **No Advertising Use:** SMS data must not be used for advertising (FinSage does not use it for advertising)
 5. **Minimum Necessary Data:** Only financial transaction data is processed (compliant)
 6. **User Consent:** Explicit opt-in required (compliant — disabled by default)
 
@@ -172,7 +172,7 @@ Google Play restricts use of `READ_SMS` and `RECEIVE_SMS` permissions. FinPilot'
 
 Users can disable Automatic Transaction Detection at any time:
 
-1. Open FinPilot Android → Settings
+1. Open FinSage Android → Settings
 2. Toggle **Automatic Transaction Detection** to OFF
 3. SMS detection stops immediately
 

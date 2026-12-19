@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">FinPilot</string>
+    <string name="app_name">FinSage</string>
     <string name="channel_name">Transaction Detection</string>
-    <string name="channel_description">FinPilot financial transaction alerts</string>
-    <string name="notification_title">FinPilot</string>
-    <string name="notification_new_transaction">FinPilot detected a new transaction.</string>
+    <string name="channel_description">FinSage financial transaction alerts</string>
+    <string name="notification_title">FinSage</string>
+    <string name="notification_new_transaction">FinSage detected a new transaction.</string>
     <string name="action_add">Add</string>
     <string name="action_ignore">Ignore</string>
     <string name="label_detection_enabled">Automatic Transaction Detection</string>
     <string name="label_auto_add">Automatic Add Mode</string>
-    <string name="privacy_info">FinPilot processes eligible bank and UPI transaction messages to automatically track your expenses. Personal conversations, OTPs, and promotional messages are ignored. Raw SMS content is never uploaded.</string>
+    <string name="privacy_info">FinSage processes eligible bank and UPI transaction messages to automatically track your expenses. Personal conversations, OTPs, and promotional messages are ignored. Raw SMS content is never uploaded.</string>
     <string name="api_base_url">http://192.168.1.6:5000/api/</string>
 </resources>

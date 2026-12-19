@@ -221,7 +221,7 @@ const Profile = () => {
         </div>
         <div className="space-y-2 text-sm text-gray-600">
           <p>
-            The FinPilot Android app can detect eligible bank and UPI transaction SMS messages
+            The FinSage Android app can detect eligible bank and UPI transaction SMS messages
             and automatically add them to your transaction history.
           </p>
           <ul className="list-disc list-inside space-y-1 text-gray-500 text-xs mt-2">

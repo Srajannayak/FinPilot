@@ -1,8 +1,14 @@
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
+import mongoose from "mongoose";
 import User from "../models/User.js";
 
+const isDatabaseConnected = () => mongoose.connection.readyState === 1;
+
 const generateToken = (id) => {
+  if (!process.env.JWT_SECRET) {
+    throw new Error("JWT_SECRET is not configured in server/.env");
+  }
   return jwt.sign({ id }, process.env.JWT_SECRET, { expiresIn: "30d" });
 };
 
@@ -15,7 +21,14 @@ export const register = async (req, res) => {
       return res.status(400).json({ message: "Please fill in all fields" });
     }
 
-    const existingUser = await User.findOne({ email });
+    if (!isDatabaseConnected()) {
+      return res.status(503).json({
+        message: "Database is not connected. Please verify MONGO_URI in server/.env.",
+      });
+    }
+
+    const normalizedEmail = email.trim().toLowerCase();
+    const existingUser = await User.findOne({ email: normalizedEmail });
     if (existingUser) {
       return res.status(400).json({ message: "User already exists with this email" });
     }
@@ -24,8 +37,8 @@ export const register = async (req, res) => {
     const hashedPassword = await bcrypt.hash(password, salt);
 
     const user = await User.create({
-      name,
-      email,
+      name: name.trim(),
+      email: normalizedEmail,
       password: hashedPassword,
     });
 
@@ -51,7 +64,14 @@ export const login = async (req, res) => {
       return res.status(400).json({ message: "Please provide email and password" });
     }
 
-    const user = await User.findOne({ email });
+    if (!isDatabaseConnected()) {
+      return res.status(503).json({
+        message: "Database is not connected. Please verify MONGO_URI in server/.env.",
+      });
+    }
+
+    const normalizedEmail = email.trim().toLowerCase();
+    const user = await User.findOne({ email: normalizedEmail });
     if (!user) {
       return res.status(401).json({ message: "Invalid email or password" });
     }
@@ -96,8 +116,8 @@ export const updateProfile = async (req, res) => {
       return res.status(404).json({ message: "User not found" });
     }
 
-    user.name = req.body.name || user.name;
-    user.email = req.body.email || user.email;
+    user.name = req.body.name ? req.body.name.trim() : user.name;
+    user.email = req.body.email ? req.body.email.trim().toLowerCase() : user.email;
     user.currency = req.body.currency || user.currency;
 
     if (req.body.password) {

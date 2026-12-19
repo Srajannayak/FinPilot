@@ -49,11 +49,11 @@ const Register = () => {
       >
         {/* Brand */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-emerald-600 text-white text-2xl font-bold mb-4 shadow-lg shadow-emerald-200">
-            F
+          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-600 text-white text-lg font-extrabold tracking-tight mb-4 shadow-lg shadow-emerald-200">
+            FS
           </div>
-          <h1 className="text-3xl font-bold text-gray-900">Create account</h1>
-          <p className="text-gray-500 mt-1">Start managing your finances today</p>
+          <h1 className="text-3xl font-bold text-gray-900">Join FinSage</h1>
+          <p className="text-gray-500 mt-1 text-sm">AI-Powered Autonomous Expense Tracker</p>
         </div>
 
         <div className="bg-white rounded-3xl shadow-xl shadow-gray-100/50 p-8 border border-gray-100">

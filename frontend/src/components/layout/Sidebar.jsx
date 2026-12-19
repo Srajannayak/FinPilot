@@ -38,12 +38,12 @@ const Sidebar = () => {
       {/* Brand */}
       <div className="px-6 py-6 border-b border-emerald-500/30">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center font-bold text-white text-lg">
-            F
+          <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center font-bold text-white text-sm tracking-tight">
+            FS
           </div>
           <div>
-            <h1 className="text-white font-bold text-lg leading-tight">FinPilot</h1>
-            <p className="text-emerald-200 text-xs">Personal Finance</p>
+            <h1 className="text-white font-bold text-lg leading-tight">FinSage</h1>
+            <p className="text-emerald-200 text-[11px] leading-tight">AI Expense Tracker</p>
           </div>
         </div>
       </div>
