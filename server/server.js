@@ -10,6 +10,10 @@ import budgetRoutes from "./routes/budgetRoutes.js";
 import goalRoutes from "./routes/goalRoutes.js";
 import dashboardRoutes from "./routes/dashboardRoutes.js";
 import analyticsRoutes from "./routes/analyticsRoutes.js";
+import accountRoutes from "./routes/accountRoutes.js";
+import debtRoutes from "./routes/debtRoutes.js";
+import scheduledRoutes from "./routes/scheduledRoutes.js";
+import chatRoutes from "./routes/chatRoutes.js";
 
 const app = express();
 
@@ -31,6 +35,10 @@ app.use("/api/budget", budgetRoutes);
 app.use("/api/goals", goalRoutes);
 app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/analytics", analyticsRoutes);
+app.use("/api/accounts", accountRoutes);
+app.use("/api/debts", debtRoutes);
+app.use("/api/scheduled", scheduledRoutes);
+app.use("/api/chat", chatRoutes);
 
 const PORT = process.env.PORT || 5000;
 

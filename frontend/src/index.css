@@ -2,33 +2,44 @@
 @tailwind components;
 @tailwind utilities;
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+:root {
+  --fs-primary: #20A66A;
+  --fs-dark: #167A50;
+  --fs-mint: #E7F6EE;
+  --fs-chat: #E5F5EC;
+  --fs-bg: #FFFFFF;
+  --fs-surface: #F8FAF9;
+  --fs-ink: #171B1A;
+  --fs-muted: #7A858A;
+  --fs-expense: #C83D55;
+  --fs-income: #229B65;
+  --fs-warning: #FFF1BE;
+  --fs-border: #E5E9E7;
 }
 
-body {
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
-  background-color: #f8fafc;
-  color: #1e293b;
-  -webkit-font-smoothing: antialiased;
+@layer base {
+  html,
+  body {
+    background-color: var(--fs-surface);
+    color: var(--fs-ink);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
+.fs-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E9E7;
+  border-radius: 1.25rem;
 }
 
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+.fs-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
 }
